@@ -13,4 +13,5 @@ nc -nlvp 4444 > incoming.exe
 
 [linux]
 locate wget.exe
+
 nc -nv 10.0.0.22 4444 < /usr/share/windows-binaries/wget.exe
