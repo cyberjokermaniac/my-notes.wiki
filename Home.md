@@ -10,7 +10,7 @@ Transfer Files through Netcat
 
 [windows] redirect any incoming data on 4444 will go to incoming.exe
 nc -nlvp 4444 > incoming.exe
-======================================================================
+
 
 [linux] - upload file to wget.exe push to windows machine 4444
 
